@@ -1,0 +1,12 @@
+apply plugin: "com.android.application"
+android {
+    namespace "com.nasheed.vortextower"
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.nasheed.vortextower"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
