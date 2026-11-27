@@ -1,0 +1,2 @@
+rootProject.name = "VortexTower"
+include ":app"
